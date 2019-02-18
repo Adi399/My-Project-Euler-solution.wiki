@@ -13,4 +13,3 @@ PROJECT EULER SOLUTION
 On the given BLOGGER site, You will find detail solution with the explanation.
 For the index page, Go to [Mars-Byte](https://mars-byte.wixsite.com/marsbyte) site Project page
 Codes are in C language but same logic you can apply in other programming languages
-![image](https://drive.google.com/file/d/1SVFmwDy1HezDf6TuLprcmc6OZpBth5pK/view?usp=sharing)
